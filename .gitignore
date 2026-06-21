@@ -1,0 +1,8 @@
+# Obsidian workspace and plugin state
+.obsidian/
+
+# Local assistant metadata
+.agents/
+.claude/
+.claudian/
+.codex/
